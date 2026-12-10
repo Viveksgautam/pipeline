@@ -2,7 +2,7 @@ pipeline {
     agent any
 
     stages {
-        stage('make folder') {
+        stage('starting') {
             steps {
                 sh '''
 					rm -r /home/ubuntu/website/*
