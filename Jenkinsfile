@@ -5,8 +5,8 @@ pipeline {
         stage('make folder') {
             steps {
                 sh '''
-					mkdir /home/ubuntu/website
-					cd /home/ubuntu/website/
+					rm -r /home/ubuntu/website/*
+					git clone https://github.com/Viveksgautam/pipeline.git
 				'''
             }
         }
