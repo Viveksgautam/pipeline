@@ -2,9 +2,12 @@ pipeline {
     agent any
 
     stages {
-        stage('Hello') {
+        stage('make folder') {
             steps {
-                echo 'Hello World'
+                sh '''
+					mkdir /home/ubuntu/website
+					cd /home/ubuntu/website/
+				'''
             }
         }
     }
