@@ -11,7 +11,7 @@ pipeline {
 				'''
             }
         }
-		stage('docker image') {
+		stage('docker-image') {
             steps {
                 sh '''
 					cd /home/ubuntu/website/pipeline/
