@@ -15,8 +15,14 @@ pipeline {
             steps {
                 sh '''
 					cd /home/ubuntu/website/pipeline/
-					docker rmi my-web:latest
 					docker build -t my-web .
+				'''
+            }
+        }
+		stage('docker container') {
+            steps {
+                sh '''
+					docker run -d --name my-web -p 80:80 my-web:latest
 				'''
             }
         }
