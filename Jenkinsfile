@@ -15,7 +15,6 @@ pipeline {
             steps {
                 sh '''
 					cd /home/ubuntu/website/pipeline/
-					docker rmi my-web:latest
 					docker build -t my-web .
 				'''
             }
