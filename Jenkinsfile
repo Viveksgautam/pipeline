@@ -11,5 +11,13 @@ pipeline {
 				'''
             }
         }
+		stage('docker image') {
+            steps {
+                sh '''
+					cd /home/ubuntu/website/pipeline/
+					docker build -t my-web .
+				'''
+            }
+        }
     }
 }
